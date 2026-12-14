@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BFI-F Learning Walk Results</title>
+<style>
+  :root {
+    --color-fg:#111418; --color-fg-muted:#5b6472; --color-panel:#ffffff; --color-border-line:#e1e4e8;
+    --cds-radius:12px; --font-anthropic-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --font-anthropic-serif:Georgia,serif;
+    --cds-gap-lg:24px; --cds-gap-md:14px; --cds-pad-lg:20px; --cds-pad-md:14px;
+  }
+  html, body { background:#fff; margin:0; padding:0; }
+  body { font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  #dash-root { max-width: 1300px; margin: 0 auto; padding: 20px; box-sizing: border-box; }
+  .dash-skeleton { background: repeating-linear-gradient(45deg,#eee,#eee 10px,#f5f5f5 10px,#f5f5f5 20px); }
+</style>
+<script>
+var PRELOAD = {"lw_walk_long": [{"response_id": "LW1", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW1", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW1", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW1", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW1", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW1", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW1", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW1", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW1", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW1", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW1", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW2", "site": "Suburu School", "grade": "4th Grade", "content_area": "Other", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Not Yet Evident", "level_rank": 1}, {"response_id": "LW2", "site": "Suburu School", "grade": "4th Grade", "content_area": "Other", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW2", "site": "Suburu School", "grade": "4th Grade", "content_area": "Other", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW2", "site": "Suburu School", "grade": "4th Grade", "content_area": "Other", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Not Yet Evident", "level_rank": 1}, {"response_id": "LW2", "site": "Suburu School", "grade": "4th Grade", "content_area": "Other", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW2", "site": "Suburu School", "grade": "4th Grade", "content_area": "Other", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW2", "site": "Suburu School", "grade": "4th Grade", "content_area": "Other", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW2", "site": "Suburu School", "grade": "4th Grade", "content_area": "Other", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW2", "site": "Suburu School", "grade": "4th Grade", "content_area": "Other", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW2", "site": "Suburu School", "grade": "4th Grade", "content_area": "Other", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW2", "site": "Suburu School", "grade": "4th Grade", "content_area": "Other", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW3", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW3", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Full Implementation", "level_rank": 4}, {"response_id": "LW3", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW3", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW3", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW3", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW3", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW3", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW3", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW3", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW3", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW4", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW4", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW4", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW4", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW4", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW4", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW4", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW4", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW4", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW4", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW4", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW5", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW5", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW5", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW5", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW5", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW5", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW5", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW5", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW5", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW5", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW5", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW6", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW6", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW6", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW6", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW6", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW6", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW6", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW6", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW6", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW6", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW6", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW7", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW7", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW7", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW7", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW7", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW7", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW7", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW7", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW7", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW7", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW7", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW8", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW8", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Full Implementation", "level_rank": 4}, {"response_id": "LW8", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW8", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Full Implementation", "level_rank": 4}, {"response_id": "LW8", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW8", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW8", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW8", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW8", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW8", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW8", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW9", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW9", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW9", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW9", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW9", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW9", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW9", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW9", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW9", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW9", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW9", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW10", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW10", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW10", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW10", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW10", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW10", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW10", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW10", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW10", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW10", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW10", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW11", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW11", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW11", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW11", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW11", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW11", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW11", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW11", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW11", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW11", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW11", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW12", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Full Implementation", "level_rank": 4}, {"response_id": "LW12", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW12", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW12", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Full Implementation", "level_rank": 4}, {"response_id": "LW12", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW12", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW12", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW12", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW12", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW12", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW12", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW13", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW13", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW13", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW13", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW13", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW13", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW13", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW13", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW13", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW13", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW13", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW14", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW14", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW14", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW14", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW14", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW14", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW14", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW14", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW14", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW14", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW14", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW15", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW15", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW15", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW15", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW15", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW15", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW15", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW15", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW15", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW15", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW15", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW16", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW16", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Not Yet Evident", "level_rank": 1}, {"response_id": "LW16", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW16", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW16", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Not Yet Evident", "level_rank": 1}, {"response_id": "LW16", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW16", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW16", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW16", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW16", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW16", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW17", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW17", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW17", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW17", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW17", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW17", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW17", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW17", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW17", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW17", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW17", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW18", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW18", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW18", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW18", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW18", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW18", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW18", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW18", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW18", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW18", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW18", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW19", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW19", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW19", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW19", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW19", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW19", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW19", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW19", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW19", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW19", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW19", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW20", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW20", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW20", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW20", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW20", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW20", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW20", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW20", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW20", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW20", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW20", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW21", "site": "Lakeside School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW21", "site": "Lakeside School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW21", "site": "Lakeside School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW21", "site": "Lakeside School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW21", "site": "Lakeside School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW21", "site": "Lakeside School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW21", "site": "Lakeside School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW21", "site": "Lakeside School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW21", "site": "Lakeside School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW21", "site": "Lakeside School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW21", "site": "Lakeside School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW22", "site": "Lakeside School", "grade": "6th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW22", "site": "Lakeside School", "grade": "6th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW22", "site": "Lakeside School", "grade": "6th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW22", "site": "Lakeside School", "grade": "6th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW22", "site": "Lakeside School", "grade": "6th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW22", "site": "Lakeside School", "grade": "6th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW22", "site": "Lakeside School", "grade": "6th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW22", "site": "Lakeside School", "grade": "6th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW22", "site": "Lakeside School", "grade": "6th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW22", "site": "Lakeside School", "grade": "6th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW22", "site": "Lakeside School", "grade": "6th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW23", "site": "Lakeside School", "grade": "5th Grade", "content_area": "ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW23", "site": "Lakeside School", "grade": "5th Grade", "content_area": "ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW23", "site": "Lakeside School", "grade": "5th Grade", "content_area": "ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW23", "site": "Lakeside School", "grade": "5th Grade", "content_area": "ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW23", "site": "Lakeside School", "grade": "5th Grade", "content_area": "ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW23", "site": "Lakeside School", "grade": "5th Grade", "content_area": "ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW23", "site": "Lakeside School", "grade": "5th Grade", "content_area": "ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW23", "site": "Lakeside School", "grade": "5th Grade", "content_area": "ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW23", "site": "Lakeside School", "grade": "5th Grade", "content_area": "ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW23", "site": "Lakeside School", "grade": "5th Grade", "content_area": "ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW23", "site": "Lakeside School", "grade": "5th Grade", "content_area": "ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW24", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Explicitly teach and post classroom expectations", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW24", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Implement consistent, predictable routines", "level": "Developing Implementation", "level_rank": 3}, {"response_id": "LW24", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use active supervision and proximity", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW24", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Maintain 5:1 positive to corrective ratio", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW24", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Design the environment to reflect student identity, access, and voice", "level": "Initial Implementation", "level_rank": 2}, {"response_id": "LW24", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Use varied active participation structures", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW24", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Build student choice and agency into culturally connected learning tasks", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW24", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Identify barriers before teaching a lesson", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW24", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide students with different ways to access content", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW24", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Provide multiple options for students to engage with learning and demonstrate understanding", "level": "Not Observed at This Time", "level_rank": 0}, {"response_id": "LW24", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "item": "Set rigorous, standards-aligned learning goals for students", "level": "Not Observed at This Time", "level_rank": 0}], "lw_freetext": [{"response_id": "LW1", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "Refer to school wide expectations.  Be more deliberate with priximity"}, {"response_id": "LW2", "site": "Suburu School", "grade": "4th Grade", "content_area": "Other", "date": "2026-12-07", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "Greetings at Door\nTurn in blue folder. Welcomed students with a name and how they want to be greeted: high five, fist bump, hug, wave. Students came into a quiet classroom: quite jazz music playing, with a Good Morning slide deck “Morning work time 8:10-8:25. 1 journal 2. Read. All 25 Ss began their work with no questions. \n\n8:20\n-Has classroom Expectations in front of room-Disney theme: come prepared; have a positive attitude, pick up your trash, work hard, raise your hand, stay seated. \n\nTeacher walked around 25% of room. \n\n8:24 \nT had Ss close book and dismissed a table at a time. When everyone is facing forward we will walk out. Some Ss talking. Teacher walked at end of line with them. Not a straight line, Ss walked to asphalt. \n\nWaiting at 8:28 Strahan came out last class. \n\nStructured PE with some exercise. Murphy calls on ss # to pick exercises. All Ss count. SDC ss tries to participate. Murphy reminded stay together when counting. They know the exercises. \n8:34\nMurhy tells them to do a jog or run points to area and tells them to come back to their number spots?\n8:37\nAll Ss back. Murphy provides free time. No sandbox. \nReleased at 8:38\n4th grade Go have fun"}, {"response_id": "LW3", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "N"}, {"response_id": "LW4", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "Reference expectatations"}, {"response_id": "LW5", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "8:49\nMurphy blows whistle. Ss line up \n8:51 ford stays by his class in line. \n8:52 Ss walk to classroom. \n\n8:53\nClass class. Eyes eyes eyes. Ss repeat. Get ur Chromebook. That’s all u need Chromebooks. \n\n8:54\nFord tells group thank you for coming in nice and quietly. We will start out STAR Math. \n\n8:55\nFord dismissed 1-5 to get Chromebook. Dismissed 5 at a time. \nReminds Ss to get a pencil out. Ss aka whete to get a pencil. \nAll Ss sitting quietly. \nWhiteboard says ELA 8:35 \nHas ROAR player with description for each letter and Ss signature. \nFord walks around and gives a few ROAR tickets. \n\n8:58\nFord tells Ss to log in but do not start. \n8:59\nFord told Ss to choose Lang Arts\nSs sit quietly teacher walks to each table area. \n“Don’t blast through it. Use ur notes or scratch paper. You did great on star reading just got to get through the math”. \nAny questions before we start?\nTeacher passed out more scratch paper. “You may begin ensure our voices are off the entire time”\n\n9:03 Ss begin testing."}, {"response_id": "LW6", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "Reference expectations"}, {"response_id": "LW7", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "9:11\nT assigning class job duties. Call on # and Ss choose job based on what’s left \n9:11\nT has Ss pass out pencil. T told Ss to pull out paper with theme. 3-5 Ss asked what it is. T holds up a Ss paper and says this is what it looks like. \nT tells 3 Ss by name thank you for pulling out your things and be ready to go. \nSs passes out a new paper. \n\n9:14\nT mascots sh sh sh we will work on turtle and hare this week. If we finish we will work on handwriting or something language arts. \nT reminds Ss that we filled out theme last week. Use it to help. \nWe will read this 2 times. Why do you think we read it two times. \nT calls on ss. Connects to watching movie over and over. Ss talk sh sh sh. That’s why we read stories over and over again. Sometimes u miss information first time. Remember when I stop reading u need to read next word. \n9:17\nT began reading story. T stays up front my monitor. \nSome ss say next word T stops at. \n\n9:20\nA ss corrected T. T said thank you for corrected me and told ss why do we read it again. Calle don ss and they said to answer QS. T said it’s to see if we missed anything. \n\n9:21\nT numbers ss so they can read together. Take turns reading each paragraph out to each other. I think 7min is sufficient enough. If you finished reading read again. \n\n9:22\nSs start talking. T goes to a group to tell them what to do. Some ss start reading. T asks a group if they r reading together. They respond yes. Most Ss r not looking following along while other reads. \n\n9:25\nWhile Ss r reading T writes on monitor with back facing Ss. \nT writes vocab?\nPerseverance (keep going)\nFriendship/ hard work/ loneliness/ determination/ persistence (refuse to give up)\n9:26 a ss makes a long sound and T says “Devante that doesn’t sound like reading” ss stops \n\n9:29\nT walks to back and tells a group what do we do if we r finished. We read it again. \nT asks Mascots let me know if u finished reading the story and read it again. A few respond. \n\nClassroom Pledge is up with all signatures."}, {"response_id": "LW8", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "See notes"}, {"response_id": "LW9", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "Reference expectations"}, {"response_id": "LW10", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "9:35\nT had Ss get out their blue folder. T paced back and forth to and repeated blue folder. \n9:35\nT told as to get out book and read we will be switching to ELD. T said u have 10min. I will call u by table group if u want to exchange with one of mine. \n\n1 ss sleeps 2 play with items in desk a few wait quietly to be called. \n\nT is keeping track of ss using her books i think while she calls then to her desk. \n\n9:40\nT walks around and passes out ROAR Ticket. Doesn’t say anything. \n\n9:41\nT calls on group 2 if they want to exchange book. \n\n9:43 T walks to middle\nOf u r in RtI out ur book away and line up on black line. If not just you can just keep reading. \n\n9:44\nT tells as to walk to Rti and walks back in with door closed. \nT walks to computer to check out another book. T calls on other 2 groups. \n\n9:46\nT said next we need to line up for choir. \n\nT showed slide deck: 1 grab choir paper, 2 line up in height order 3 if u r in rm 601 or 903 at 9:58 go to the cafeteria. \n\nT walked around area by her desk. \n\n9:50\nT told Ss they had 2 more minutes before lining up for choir. \n\n9:51\nT said u have 2 min to clear desk and if u do that u can earn ur last ornament. As asked do we get out prize today?  T said possibly. \n\n9:52\nT walks around. Most Ss ready. \n\n9:53\nT tells them they need to get in height order without talking. \nT asked if they think they earned their last ornament. T said not sure because she heard talking. \n\n9:54 \nT has them line up. \nT asks does everyone have their choir paper. 18 Ss \n\n\n\nClassroom Expectations posted at back in between cabinets. \n\n808 Strahan \n\nHLP 1-5 notes: \n\n3  options for Greetings at the Door( greet variability. Most opted for the hug. Prompt was given, greeting was decided by the student, all greeted by name and with eye contact. Some received a compliment. Girls came in first; overall Greeting at the Door was slow. Perhaps more prompting to get folder out when initially picking up from morning recess or allow students to come in, with back pack, to receive greeting at the door, take the red folder out, then when going out to PE, place back pack on hook. \n\nRoutines included prompts and timers. Some students still off-task. No connection to ROAR expectations. ROAR tickets were given out. Students followed bathroom sign out. Check out book routine was good as well. \n\nRTI Transition prompt, lineup on black line outside. Not named. Prompts were given. \n\nDid walk around when not checking out books, ie: would give ROAR tickets. \n\nA number of classroom artifacts showcasing student work; Holiday Cheer Recipe, Our Brightest Work. \n\nRoutine posters or classroom rules posted but not referenced to build common language. Virtual board did have written steps for choir transition. \n\nBSPS x2 while many other opportunities for 5:1 were observed. Gentle redirections."}, {"response_id": "LW11", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "Reference expectations"}, {"response_id": "LW12", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "See feedback form"}, {"response_id": "LW13", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "See feedback notes"}, {"response_id": "LW14", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "Personalize greeting/good use of recognizing the lakeside way thoughout"}, {"response_id": "LW15", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "Travis\n7:57\nGreetings at the door: \nRemember assignment is on board\nHad a greeting to choose from-thumbs up, wave, peace sign, salute. High five…\n\n7:59\nReminded as about hood off and what to do. \nThank u for getting out Chromebooks. Chair next to u quietly get it down. \n\n8:00\nI see some thumbs up. \n\n8:00\nNow we listen to our announcements. \n\nAs asked what about secret santa?  We will go over that after announcement. \n\n8:03\nT played quiet music\nT says I don’t see and called on 4-5 names. \nT let them know about holiday shop on Thursday. \n\n8:03\nGoes over todays assignments that r on board. \n\n8:04\nHas Ss open Chromebook and do their reading. Had groups change lunch count hot/cold. \nReminder about choir concert and referee to calendar. \n\n8:06 \nReleased next group for lunch count for hot/cold\n Ss worked on studies weekly on Chromebook. \nT looked for lunch count stars not moves. \n\n8:09\nT pulls up slide deck with spelling words. \nT places marbles in colored tin cups for group points. \n\nT answers Q as needed\n\n8:10\nAsks Ss if they need to make a lunch star move. No one gets up. \n\n8:11\nAfter finishing #1 assignment on board One as gets out handwriting #2 assignment on board. \n\nT continues to walk around and help raised hands. \n\n8:15\nT continues to help as who raise their hand \n\n8:17\nT gives marbles to 2 groups and comments I see green group switching over to cursive. \nT provides verbal reminders on letters they r working on."}, {"response_id": "LW16", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "See feedback"}, {"response_id": "LW17", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "Continue giving examples or explicit feedback of “The Lakeside Way” throughout lesson.  Personalize your greetings."}, {"response_id": "LW18", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "8:29\nSS take Star assessment. T walked around. \n\nOn slide deck: 1 Spelling Wk 16 (10min); 2 Star Test; read quietly when finished \nHad a snoopy winter timer for the spelling activity. \n\n8:31\nT says “As you finish make sure you look at the screen” (for next assignment)\n\nT continues to walk around \n\n8:33\nSs independently gets out book to read. \nT continues to walk around. \n\n8:35\nT says “it’s 8:35 U have 5min and we will pause our test. You still have 5min”\nT continues to walk around. \n\n8:38\nT says “please wrap up your last sentence and pause ur test”. Please get out your inference worksheet and give me a ready signal. \nPress stop test it will allow you to resume later. Said this 6 times. \n\nT asked ss to raise their hand quietly if they need an inference worksheet. \n\n8:40\nI see a ready signal from —said three student names and continued as more provided signal “hands on table top or thumbs up”\n\n8:42\nT displayed her worksheet on screen. One ss still looking for it. \n\nT reminds Ss about making an inference. \n\n8:42\nT asked for Mario and Luigi. Ss raised hand. \nT had Mario TPS to Luigi to read their sentence on the worksheet then Luigi would read theirs\nT said “Go”\nMost Ss did not follow TPS Anchor chart. T did not reference to it. \n\n8:44\nT asked for ready signal and T held thumbs up. \n“I see it form ___ groups”\n\n8:45\nT said let’s call on someone to share timber we use our sentence frame. \nUsed practice stick and ss read “ I can infer_____”\nT called on other ss for evidenc"}, {"response_id": "LW19", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "See feedback"}, {"response_id": "LW20", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "Reference “The lakeside way” teach students  to transition more independently."}, {"response_id": "LW21", "site": "Lakeside School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "8:54\nT walks around while ss work on My Math Test. \n\nTimer on board counting down\n\nOn whiteboard:\nTask: math test \nIf finished classroom decor activity\nOn slide deck:\nThe Lakeside Way ( respectful, responsible, safe)\nReminder on Raise, Wait, State (explanation under each)\n\n8:58\nT reminded as they “ u have 2 min before ELD and we will pause our test and finish when we get back but u guys r doing good”\n\nT continues to walk around and help raised hands. \n\n9:01\nChime\nT “please pause ur test and I’m looking for a group ready to switch for ELD”\nT gives dojo points “thank you mateo for showing me u r ready”\n\nT gives bulldog bucks to a ss to give to ss who r lined up outside. \n\nT release groups to ELD. \n\n9:03\nT still releasing groups “if you I’m Mr. Sanchez class”\n\n9:06\nT welcomes ss with “good morning” as they walk in. \n\n9:07\nT tells ss to turn to pg 146 and gives dojo points for being ready by ss name. \n\nT has Ss look over pg 146\nT reviewed 2 vocabs and had Ss repeat word \n\n9:09\nT went over expectations\nAsked for ss to read respectful \nAsked another ss to read responsible\nAsked another ss to read safe\n\n9:10\nT reminded ss about Raise, Wait, State. T read what that means."}, {"response_id": "LW22", "site": "Lakeside School", "grade": "6th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "Reference “The Lakeside Way” work on routines"}, {"response_id": "LW23", "site": "Lakeside School", "grade": "5th Grade", "content_area": "ELD", "date": "2026-12-08", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "9:17\nT has 9 Mickey Mouse pics showing feelings and called on ss to say which one they feel like with a sentence frame: I feel like ____ because ____.  All Ss used sent frame\n\n9:18\nT had Ss turn to pg 146 and waited for groups who were ready—thumbs up. \nT gave points \n\n9:19\nT told as first read with audio second will choose and third with ur group. \n\nT provided ss with a pass. Then began to walk around. \n\n9:21\nT called on a few ss-cold call\n\nT gave a ss a great job ticket for a complete sentence. \n\n9:22\nAsked as if they wanted to be a character. \n\nT walked over to a ss to check on him. He said he was tired. \n\n9:25\nT asked ss to give readers 2 snaps. Some clapped and some snapped. T reminded snaps. They snapped. \n\nT had groups discuss the problem and the solution. \n\nT walks around listening. \n\n9:26\nSome groups give thumbs up\nT continues to walk around. \nT sets timer to 3 sec\n\nTimer goes off and t says one groups will tell me. Grabs cards and calls on group 2. \nT reminds Ss to speak in a complete sentence. \n\nT calls on another Ss\n\nNot all Ss r engaged. \n\n9:28\nT asked if anyone has been on a hike. Called on 3 Ss\n\n9:29\nT had Ss one practice book to of 80 what page—students repeated “80”\n\nT gave group points for being ready. \n\n9:30\nT says they will play audio—this has answers. \nSs try to fill out while played. \n\n9:31\nT plays passage again. \n\n9:32\nT gave 2 min on timer on whiteboard to see if they have the same answer as their partners. \n\nT walks around room. \n\n9:33\nT says thank you group 2 for showing me ur ready—they had thumbs up. \n\n9:34\nT calls on ss to read sentence and fill in blank. \nT fills in blank on his passage on monitor."}, {"response_id": "LW24", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1", "question": "Evidence, notes & next steps", "text": "lakeside way"}], "lw_response_meta": [{"response_id": "LW1", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1"}, {"response_id": "LW2", "site": "Suburu School", "grade": "4th Grade", "content_area": "Other", "date": "2026-12-07", "cycle": "Learning Walk 1"}, {"response_id": "LW3", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1"}, {"response_id": "LW4", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1"}, {"response_id": "LW5", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1"}, {"response_id": "LW6", "site": "Suburu School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-07", "cycle": "Learning Walk 1"}, {"response_id": "LW7", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1"}, {"response_id": "LW8", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1"}, {"response_id": "LW9", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1"}, {"response_id": "LW10", "site": "Suburu School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1"}, {"response_id": "LW11", "site": "Suburu School", "grade": "5th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1"}, {"response_id": "LW12", "site": "Suburu School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1"}, {"response_id": "LW13", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1"}, {"response_id": "LW14", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1"}, {"response_id": "LW15", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1"}, {"response_id": "LW16", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1"}, {"response_id": "LW17", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1"}, {"response_id": "LW18", "site": "Lakeside School", "grade": "4th Grade", "content_area": "ELA/ELD", "date": "2026-12-07", "cycle": "Learning Walk 1"}, {"response_id": "LW19", "site": "Lakeside School", "grade": "3rd Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1"}, {"response_id": "LW20", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1"}, {"response_id": "LW21", "site": "Lakeside School", "grade": "5th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1"}, {"response_id": "LW22", "site": "Lakeside School", "grade": "6th Grade", "content_area": "ELA/ELD", "date": "2026-12-08", "cycle": "Learning Walk 1"}, {"response_id": "LW23", "site": "Lakeside School", "grade": "5th Grade", "content_area": "ELD", "date": "2026-12-08", "cycle": "Learning Walk 1"}, {"response_id": "LW24", "site": "Lakeside School", "grade": "6th Grade", "content_area": "Math", "date": "2026-12-08", "cycle": "Learning Walk 1"}]};
+window.dash = (function() {
+  var _datasets = {};
+  var _draws = {};
+  var _onDataFns = [];
+  var _params = {grade: 'all', site: 'all', content_area: 'all'};
+  function redrawEverything() {
+    Object.keys(_draws).forEach(function(name) {
+      document.querySelectorAll('[data-draw="'+name+'"]').forEach(function(el) { _draws[name](el); });
+    });
+    _onDataFns.forEach(function(fn) { fn(); });
+  }
+  return {
+    colors: ['#4C6EF5','#F08C3A','#2BAE66','#B5538C','#1FA7B3','#C9A227','#7A5CF0','#D9544F'],
+    data: function(id) {
+      if (_datasets[id]) return _datasets[id];
+      if (PRELOAD[id]) { _datasets[id] = {status:'ok', data: PRELOAD[id]}; return _datasets[id]; }
+      return {status:'loading', data: []};
+    },
+    calc: function(id, opts) {},
+    draw: function(name, fn) {
+      _draws[name] = fn;
+      setTimeout(function() {
+        document.querySelectorAll('[data-draw="'+name+'"]').forEach(function(el) { fn(el); });
+      }, 0);
+    },
+    onData: function(fn) { _onDataFns.push(fn); fn(); },
+    params: function() { return _params; },
+    setParams: function(patch) {
+      Object.keys(patch).forEach(function(k) { _params[k] = patch[k]; });
+      redrawEverything();
+    },
+    resetParams: function() { _params = {grade: 'all', site: 'all', content_area: 'all'}; redrawEverything(); },
+    setLink: function() {}
+  };
+})();
+</script>
+</head>
+<body>
+<div id="dash-root">
+<meta name="dash-one-writer">
+<style>
+  .wrap { display: flex; flex-direction: column; gap: var(--cds-gap-lg, 24px); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .title { font-family: var(--font-anthropic-serif); font-size: 26px; font-weight: 600; margin: 0; }
+  .round-label { font-size: 13px; font-weight: 500; color: var(--color-fg-muted); margin: 4px 0 0; }
+  .headline-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius, 12px);
+    padding: var(--cds-pad-md, 14px) var(--cds-pad-lg, 20px); }
+  .headline-text { font-size: 15px; margin: 0; }
+  .headline-text b { color: var(--accent-0, #4C6EF5); }
+  .note { font-size: 12px; color: var(--color-fg-muted); margin: 4px 0 0; }
+  .global-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-lg, 24px); align-items: flex-end;
+    background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius, 12px);
+    padding: var(--cds-pad-md, 14px) var(--cds-pad-lg, 20px); }
+  .seg-group { display: flex; flex-direction: column; gap: 6px; }
+  .seg-label { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; color: var(--color-fg-muted); }
+  .seg { display: flex; flex-wrap: wrap; gap: 4px; }
+  .seg-btn { font-size: 13px; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--color-border-line);
+    background: var(--color-panel); color: var(--color-fg); cursor: pointer; }
+  .seg-btn.active { background: var(--accent-0, #4C6EF5); border-color: var(--accent-0, #4C6EF5); color: #fff; }
+  .reset-link { background: none; border: none; color: var(--color-fg-muted); font-size: 13px;
+    text-decoration: underline; cursor: pointer; padding: 6px 0; }
+  h3.subsection-title { font-family: var(--font-anthropic-sans); font-size: 15px; font-weight: 600; margin: 4px 0 0; color: var(--color-fg); }
+  .chart-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: var(--cds-gap-md, 14px); }
+  .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius, 12px);
+    padding: var(--cds-pad-md, 14px); display: flex; flex-direction: column; gap: 6px; }
+  .card-title { font-size: var(--cds-font-size-body, 14px); font-weight: var(--cds-font-weight-medium, 600); margin: 0; line-height: 1.3; }
+  .card-sub { font-size: var(--cds-font-size-caption, 11px); color: var(--color-fg-muted); margin: 0; text-transform: uppercase; letter-spacing: .02em; }
+  .chart-box { position: relative; min-height: 110px; }
+  .chart-box svg { display: block; overflow: visible; }
+  .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover, var(--color-panel)); border: 1px solid var(--color-border-line);
+    border-radius: var(--cds-radius, 8px); padding: 4px 8px; font-size: 11px; color: var(--color-fg); box-shadow: var(--cds-shadow-popover, 0 2px 8px rgba(0,0,0,.15));
+    white-space: nowrap; opacity: 0; transition: opacity .1s; z-index: 5; }
+  .tip.show { opacity: 1; }
+  .text-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--cds-gap-md, 14px); align-items: start; }
+  .text-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius, 12px);
+    padding: var(--cds-pad-md, 14px); display: flex; flex-direction: column; gap: 6px; }
+  .text-meta { font-size: 11px; color: var(--color-fg-muted); text-transform: uppercase; letter-spacing: .02em; }
+  .text-body { font-size: 13.5px; line-height: 1.45; margin: 0; white-space: pre-wrap; }
+  .empty-note { color: var(--color-fg-muted); font-size: 13px; padding: 20px; text-align: center; }
+  details.text-card { padding: 0; overflow: hidden; }
+  details.text-card > summary { list-style: none; cursor: pointer; padding: var(--cds-pad-md, 14px); display: flex;
+    flex-direction: column; gap: 6px; }
+  details.text-card > summary::-webkit-details-marker { display: none; }
+  details.text-card > summary::marker { content: ''; }
+  .text-summary-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .text-chevron { font-size: 10px; color: var(--color-fg-muted); flex-shrink: 0; }
+  details.text-card[open] .text-chevron { transform: rotate(90deg); }
+  .text-preview { font-size: 13.5px; line-height: 1.45; margin: 0; color: var(--color-fg-muted); }
+  details.text-card[open] .text-preview { display: none; }
+  details.text-card > .text-body { padding: 0 var(--cds-pad-md, 14px) var(--cds-pad-md, 14px); }
+  .freetext-controls { display: flex; gap: 14px; margin: -8px 0 4px; }
+  .freetext-controls button { background: none; border: none; color: var(--color-fg-muted); font-size: 12px;
+    text-decoration: underline; cursor: pointer; padding: 0; }
+  .freetext-q-group { margin-bottom: var(--cds-gap-lg, 24px); }
+  .freetext-q-group:last-child { margin-bottom: 0; }
+  .freetext-q-title { font-family: var(--font-anthropic-sans); font-size: 14px; font-weight: var(--cds-font-weight-medium, 600);
+    margin: 0 0 10px; color: var(--color-fg); }
+  .freetext-q-count { font-weight: 400; color: var(--color-fg-muted); }
+  .growth-legend { display: flex; flex-wrap: wrap; gap: 6px 10px; margin-bottom: 4px; }
+  .growth-legend-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--color-fg-muted);
+    background: none; border: none; font-family: var(--font-anthropic-sans); cursor: pointer; user-select: none;
+    padding: 3px 6px; margin: 0; border-radius: 6px; transition: opacity .15s, background .15s; }
+  .growth-legend-item:hover { background: var(--color-panel-muted, rgba(0,0,0,0.04)); }
+  .growth-legend-item:focus-visible { outline: 2px solid var(--color-fg-muted); outline-offset: 1px; }
+  .growth-legend-item[aria-pressed="false"] { opacity: 0.35; }
+  .growth-legend-swatch { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex-shrink: 0; }
+  .growth-chart-box { min-height: 300px; }
+</style>
+
+<div class="wrap">
+  <div>
+    <h1 class="title">BFI-F Learning Walk Results</h1>
+    <p class="round-label">Learning Walk 1 &middot; Dec 7&ndash;8, 2026</p>
+  </div>
+
+  <div class="headline-card">
+    <p class="headline-text"><b data-draw="hl-lw-n" data-source="lw_response_meta">&mdash;</b> of 24 learning walks shown. Of practices observed (excluding "not observed"), <b data-draw="hl-lw-developing" data-source="lw_walk_long">&mdash;</b> were rated "Developing" or "Full Implementation."</p>
+    <p class="note">Updates live as you change the filters below.</p>
+  </div>
+
+  <div class="global-controls">
+    <div class="seg-group">
+      <span class="seg-label">Grade level</span>
+      <div class="seg" id="grade-seg" role="group" aria-label="Filter by grade level"></div>
+    </div>
+    <div class="seg-group">
+      <span class="seg-label">School site</span>
+      <div class="seg" id="site-seg" role="group" aria-label="Filter by school site"></div>
+    </div>
+    <div class="seg-group">
+      <span class="seg-label">Content area</span>
+      <div class="seg" id="content-area-seg" role="group" aria-label="Filter by content area"></div>
+    </div>
+    <div class="seg-group">
+      <span class="seg-label">&#8203;</span>
+      <button class="reset-link" id="reset-filters" type="button">Reset filters</button>
+    </div>
+  </div>
+
+  <h3 class="subsection-title">Implementation level by practice (11 of 11)</h3>
+  <div class="chart-grid">
+    <div class="card">
+  <h4 class="card-title">HLP 1. Explicitly teach and post classroom expectations</h4>
+  <p class="card-sub">LEARNING WALK · IMPLEMENTATION LEVEL</p>
+  <div class="chart-box dash-skeleton" data-draw="rankchart" data-source="lw_walk_long"
+       data-filter-key="item" data-filter-value="Explicitly teach and post classroom expectations"
+       data-count-field="level" data-levels="[[&quot;Not Observed at This Time&quot;, &quot;Not Observed&quot;], [&quot;Not Yet Evident&quot;, &quot;Not Evident&quot;], [&quot;Initial Implementation&quot;, &quot;Initial&quot;], [&quot;Developing Implementation&quot;, &quot;Developing&quot;], [&quot;Full Implementation&quot;, &quot;Full&quot;]]"
+       role="img" aria-label="HLP 1. Explicitly teach and post classroom expectations response distribution"></div>
+</div>
+<div class="card">
+  <h4 class="card-title">HLP 2. Implement consistent, predictable routines</h4>
+  <p class="card-sub">LEARNING WALK · IMPLEMENTATION LEVEL</p>
+  <div class="chart-box dash-skeleton" data-draw="rankchart" data-source="lw_walk_long"
+       data-filter-key="item" data-filter-value="Implement consistent, predictable routines"
+       data-count-field="level" data-levels="[[&quot;Not Observed at This Time&quot;, &quot;Not Observed&quot;], [&quot;Not Yet Evident&quot;, &quot;Not Evident&quot;], [&quot;Initial Implementation&quot;, &quot;Initial&quot;], [&quot;Developing Implementation&quot;, &quot;Developing&quot;], [&quot;Full Implementation&quot;, &quot;Full&quot;]]"
+       role="img" aria-label="HLP 2. Implement consistent, predictable routines response distribution"></div>
+</div>
+<div class="card">
+  <h4 class="card-title">HLP 3. Use active supervision and proximity</h4>
+  <p class="card-sub">LEARNING WALK · IMPLEMENTATION LEVEL</p>
+  <div class="chart-box dash-skeleton" data-draw="rankchart" data-source="lw_walk_long"
+       data-filter-key="item" data-filter-value="Use active supervision and proximity"
+       data-count-field="level" data-levels="[[&quot;Not Observed at This Time&quot;, &quot;Not Observed&quot;], [&quot;Not Yet Evident&quot;, &quot;Not Evident&quot;], [&quot;Initial Implementation&quot;, &quot;Initial&quot;], [&quot;Developing Implementation&quot;, &quot;Developing&quot;], [&quot;Full Implementation&quot;, &quot;Full&quot;]]"
+       role="img" aria-label="HLP 3. Use active supervision and proximity response distribution"></div>
+</div>
+<div class="card">
+  <h4 class="card-title">HLP 4. Maintain 5:1 positive to corrective ratio</h4>
+  <p class="card-sub">LEARNING WALK · IMPLEMENTATION LEVEL</p>
+  <div class="chart-box dash-skeleton" data-draw="rankchart" data-source="lw_walk_long"
+       data-filter-key="item" data-filter-value="Maintain 5:1 positive to corrective ratio"
+       data-count-field="level" data-levels="[[&quot;Not Observed at This Time&quot;, &quot;Not Observed&quot;], [&quot;Not Yet Evident&quot;, &quot;Not Evident&quot;], [&quot;Initial Implementation&quot;, &quot;Initial&quot;], [&quot;Developing Implementation&quot;, &quot;Developing&quot;], [&quot;Full Implementation&quot;, &quot;Full&quot;]]"
+       role="img" aria-label="HLP 4. Maintain 5:1 positive to corrective ratio response distribution"></div>
+</div>
+<div class="card">
+  <h4 class="card-title">HLP 5. Design the environment to reflect student identity, access, and voice</h4>
+  <p class="card-sub">LEARNING WALK · IMPLEMENTATION LEVEL</p>
+  <div class="chart-box dash-skeleton" data-draw="rankchart" data-source="lw_walk_long"
+       data-filter-key="item" data-filter-value="Design the environment to reflect student identity, access, and voice"
+       data-count-field="level" data-levels="[[&quot;Not Observed at This Time&quot;, &quot;Not Observed&quot;], [&quot;Not Yet Evident&quot;, &quot;Not Evident&quot;], [&quot;Initial Implementation&quot;, &quot;Initial&quot;], [&quot;Developing Implementation&quot;, &quot;Developing&quot;], [&quot;Full Implementation&quot;, &quot;Full&quot;]]"
+       role="img" aria-label="HLP 5. Design the environment to reflect student identity, access, and voice response distribution"></div>
+</div>
+<div class="card">
+  <h4 class="card-title">HLP 6. Use varied active participation structures</h4>
+  <p class="card-sub">LEARNING WALK · IMPLEMENTATION LEVEL</p>
+  <div class="chart-box dash-skeleton" data-draw="rankchart" data-source="lw_walk_long"
+       data-filter-key="item" data-filter-value="Use varied active participation structures"
+       data-count-field="level" data-levels="[[&quot;Not Observed at This Time&quot;, &quot;Not Observed&quot;], [&quot;Not Yet Evident&quot;, &quot;Not Evident&quot;], [&quot;Initial Implementation&quot;, &quot;Initial&quot;], [&quot;Developing Implementation&quot;, &quot;Developing&quot;], [&quot;Full Implementation&quot;, &quot;Full&quot;]]"
+       role="img" aria-label="HLP 6. Use varied active participation structures response distribution"></div>
+</div>
+<div class="card">
+  <h4 class="card-title">HLP 7. Build student choice and agency into culturally connected learning tasks</h4>
+  <p class="card-sub">LEARNING WALK · IMPLEMENTATION LEVEL</p>
+  <div class="chart-box dash-skeleton" data-draw="rankchart" data-source="lw_walk_long"
+       data-filter-key="item" data-filter-value="Build student choice and agency into culturally connected learning tasks"
+       data-count-field="level" data-levels="[[&quot;Not Observed at This Time&quot;, &quot;Not Observed&quot;], [&quot;Not Yet Evident&quot;, &quot;Not Evident&quot;], [&quot;Initial Implementation&quot;, &quot;Initial&quot;], [&quot;Developing Implementation&quot;, &quot;Developing&quot;], [&quot;Full Implementation&quot;, &quot;Full&quot;]]"
+       role="img" aria-label="HLP 7. Build student choice and agency into culturally connected learning tasks response distribution"></div>
+</div>
+<div class="card">
+  <h4 class="card-title">HLP 8. Identify barriers before teaching a lesson</h4>
+  <p class="card-sub">LEARNING WALK · IMPLEMENTATION LEVEL</p>
+  <div class="chart-box dash-skeleton" data-draw="rankchart" data-source="lw_walk_long"
+       data-filter-key="item" data-filter-value="Identify barriers before teaching a lesson"
+       data-count-field="level" data-levels="[[&quot;Not Observed at This Time&quot;, &quot;Not Observed&quot;], [&quot;Not Yet Evident&quot;, &quot;Not Evident&quot;], [&quot;Initial Implementation&quot;, &quot;Initial&quot;], [&quot;Developing Implementation&quot;, &quot;Developing&quot;], [&quot;Full Implementation&quot;, &quot;Full&quot;]]"
+       role="img" aria-label="HLP 8. Identify barriers before teaching a lesson response distribution"></div>
+</div>
+<div class="card">
+  <h4 class="card-title">HLP 9. Provide students with different ways to access content</h4>
+  <p class="card-sub">LEARNING WALK · IMPLEMENTATION LEVEL</p>
+  <div class="chart-box dash-skeleton" data-draw="rankchart" data-source="lw_walk_long"
+       data-filter-key="item" data-filter-value="Provide students with different ways to access content"
+       data-count-field="level" data-levels="[[&quot;Not Observed at This Time&quot;, &quot;Not Observed&quot;], [&quot;Not Yet Evident&quot;, &quot;Not Evident&quot;], [&quot;Initial Implementation&quot;, &quot;Initial&quot;], [&quot;Developing Implementation&quot;, &quot;Developing&quot;], [&quot;Full Implementation&quot;, &quot;Full&quot;]]"
+       role="img" aria-label="HLP 9. Provide students with different ways to access content response distribution"></div>
+</div>
+<div class="card">
+  <h4 class="card-title">HLP 10. Provide multiple options for students to engage with learning and demonstrate understanding</h4>
+  <p class="card-sub">LEARNING WALK · IMPLEMENTATION LEVEL</p>
+  <div class="chart-box dash-skeleton" data-draw="rankchart" data-source="lw_walk_long"
+       data-filter-key="item" data-filter-value="Provide multiple options for students to engage with learning and demonstrate understanding"
+       data-count-field="level" data-levels="[[&quot;Not Observed at This Time&quot;, &quot;Not Observed&quot;], [&quot;Not Yet Evident&quot;, &quot;Not Evident&quot;], [&quot;Initial Implementation&quot;, &quot;Initial&quot;], [&quot;Developing Implementation&quot;, &quot;Developing&quot;], [&quot;Full Implementation&quot;, &quot;Full&quot;]]"
+       role="img" aria-label="HLP 10. Provide multiple options for students to engage with learning and demonstrate understanding response distribution"></div>
+</div>
+<div class="card">
+  <h4 class="card-title">HLP 11. Set rigorous, standards-aligned learning goals for students</h4>
+  <p class="card-sub">LEARNING WALK · IMPLEMENTATION LEVEL</p>
+  <div class="chart-box dash-skeleton" data-draw="rankchart" data-source="lw_walk_long"
+       data-filter-key="item" data-filter-value="Set rigorous, standards-aligned learning goals for students"
+       data-count-field="level" data-levels="[[&quot;Not Observed at This Time&quot;, &quot;Not Observed&quot;], [&quot;Not Yet Evident&quot;, &quot;Not Evident&quot;], [&quot;Initial Implementation&quot;, &quot;Initial&quot;], [&quot;Developing Implementation&quot;, &quot;Developing&quot;], [&quot;Full Implementation&quot;, &quot;Full&quot;]]"
+       role="img" aria-label="HLP 11. Set rigorous, standards-aligned learning goals for students response distribution"></div>
+</div>
+  </div>
+
+  <h3 class="subsection-title">Growth over time by practice</h3>
+  <p class="note" style="margin-top:-12px">Each implementation level converts to a score (Not Yet Evident = 0, Initial = 1, Developing = 2, Full = 3); "Not Observed at This Time" responses are excluded rather than counted as 0. One line per HLP, averaged per learning walk round. With only 1 round so far, lines will start to show real trends as more rounds are added. Click a practice below to show or hide it &mdash; handy once more rounds make the chart busier.</p>
+  <div class="freetext-controls">
+    <button type="button" id="growth-show-all">Show all</button>
+    <button type="button" id="growth-hide-all">Hide all</button>
+  </div>
+  <div class="growth-legend" id="growth-legend">
+    <button type="button" class="growth-legend-item" data-item="Explicitly teach and post classroom expectations" aria-pressed="true"><span class="growth-legend-swatch" style="background:#4C6EF5"></span>HLP 1. Explicitly teach and post classroom expectations</button>
+<button type="button" class="growth-legend-item" data-item="Implement consistent, predictable routines" aria-pressed="true"><span class="growth-legend-swatch" style="background:#F08C3A"></span>HLP 2. Implement consistent, predictable routines</button>
+<button type="button" class="growth-legend-item" data-item="Use active supervision and proximity" aria-pressed="true"><span class="growth-legend-swatch" style="background:#2BAE66"></span>HLP 3. Use active supervision and proximity</button>
+<button type="button" class="growth-legend-item" data-item="Maintain 5:1 positive to corrective ratio" aria-pressed="true"><span class="growth-legend-swatch" style="background:#B5538C"></span>HLP 4. Maintain 5:1 positive to corrective ratio</button>
+<button type="button" class="growth-legend-item" data-item="Design the environment to reflect student identity, access, and voice" aria-pressed="true"><span class="growth-legend-swatch" style="background:#1FA7B3"></span>HLP 5. Design the environment to reflect student identity, access, and voice</button>
+<button type="button" class="growth-legend-item" data-item="Use varied active participation structures" aria-pressed="true"><span class="growth-legend-swatch" style="background:#C9A227"></span>HLP 6. Use varied active participation structures</button>
+<button type="button" class="growth-legend-item" data-item="Build student choice and agency into culturally connected learning tasks" aria-pressed="true"><span class="growth-legend-swatch" style="background:#7A5CF0"></span>HLP 7. Build student choice and agency into culturally connected learning tasks</button>
+<button type="button" class="growth-legend-item" data-item="Identify barriers before teaching a lesson" aria-pressed="true"><span class="growth-legend-swatch" style="background:#D9544F"></span>HLP 8. Identify barriers before teaching a lesson</button>
+<button type="button" class="growth-legend-item" data-item="Provide students with different ways to access content" aria-pressed="true"><span class="growth-legend-swatch" style="background:#2E8B57"></span>HLP 9. Provide students with different ways to access content</button>
+<button type="button" class="growth-legend-item" data-item="Provide multiple options for students to engage with learning and demonstrate understanding" aria-pressed="true"><span class="growth-legend-swatch" style="background:#D6336C"></span>HLP 10. Provide multiple options for students to engage with learning and demonstrate understanding</button>
+<button type="button" class="growth-legend-item" data-item="Set rigorous, standards-aligned learning goals for students" aria-pressed="true"><span class="growth-legend-swatch" style="background:#495057"></span>HLP 11. Set rigorous, standards-aligned learning goals for students</button>
+  </div>
+  <div class="chart-box growth-chart-box dash-skeleton" data-draw="growthchart"
+       role="img" aria-label="Average implementation score per practice, by learning walk round"></div>
+
+  <h3 class="subsection-title">Evidence from the walks</h3>
+  <p class="note" style="margin-top:-12px">Observer notes, filtered the same way as the charts above. Longer notes are collapsed to a preview &mdash; click one to read the rest.</p>
+  <div class="freetext-controls">
+    <button type="button" id="expand-all-notes">Expand all</button>
+    <button type="button" id="collapse-all-notes">Collapse all</button>
+  </div>
+  <div id="lw-freetext-container" data-draw="lw-freetext"></div>
+</div>
+
+<script>
+(function() {
+  var root = document.getElementById('dash-root') || document.body;
+  var GRADE_ORDER = ['Kindergarten', '1st Grade', '2nd Grade', '3rd Grade', '4th Grade', '5th Grade', '6th Grade',
+                      '7th Grade', '8th Grade', '9th Grade', '10th Grade', '11th Grade', '12th Grade'];
+  var LW_ITEMS = ["Explicitly teach and post classroom expectations", "Implement consistent, predictable routines", "Use active supervision and proximity", "Maintain 5:1 positive to corrective ratio", "Design the environment to reflect student identity, access, and voice", "Use varied active participation structures", "Build student choice and agency into culturally connected learning tasks", "Identify barriers before teaching a lesson", "Provide students with different ways to access content", "Provide multiple options for students to engage with learning and demonstrate understanding", "Set rigorous, standards-aligned learning goals for students"];
+  var CYCLES_IN_ORDER = ["Learning Walk 1"];
+  var GROWTH_COLORS = ["#4C6EF5", "#F08C3A", "#2BAE66", "#B5538C", "#1FA7B3", "#C9A227", "#7A5CF0", "#D9544F", "#2E8B57", "#D6336C", "#495057"];
+  var HIDDEN_HLPS = {}; // item -> true when hidden via the legend toggle
+  var SCORE_MAP = {
+    'Not Yet Evident': 0,
+    'Initial Implementation': 1,
+    'Developing Implementation': 2,
+    'Full Implementation': 3
+  };
+
+  function setAccentVars() {
+    var c = (window.dash && dash.colors) || ['#4C6EF5', '#F08C3A', '#2BAE66', '#B5538C', '#1FA7B3', '#C9A227', '#7A5CF0', '#D9544F'];
+    root.style.setProperty('--accent-0', c[0]);
+  }
+  setAccentVars();
+
+  function match(row) {
+    var p = dash.params();
+    var grade = p.grade || 'all', site = p.site || 'all', contentArea = p.content_area || 'all';
+    return (grade === 'all' || row.grade === grade)
+      && (site === 'all' || row.site === site)
+      && (contentArea === 'all' || row.content_area === contentArea);
+  }
+
+  function showTip(el, container, text, x, y) {
+    var tip = container.querySelector('.tip');
+    if (!tip) { tip = document.createElement('div'); tip.className = 'tip'; container.appendChild(tip); }
+    tip.textContent = text;
+    tip.style.left = x + 'px';
+    tip.style.top = y + 'px';
+    tip.classList.add('show');
+  }
+  function hideTip(container) {
+    var tip = container.querySelector('.tip');
+    if (tip) tip.classList.remove('show');
+  }
+
+  function drawRankChart(el) {
+    var dataset = el.dataset.source;
+    var filterKey = el.dataset.filterKey;
+    var filterValue = el.dataset.filterValue;
+    var countField = el.dataset.countField;
+    var levels = JSON.parse(el.dataset.levels);
+    var g = dash.data(dataset);
+    if (g.status !== 'ok') { el.classList.add('dash-skeleton'); return; }
+    el.classList.remove('dash-skeleton');
+    while (el.firstChild) el.removeChild(el.firstChild);
+
+    var rows = g.data.filter(function(r) {
+      if (filterKey && r[filterKey] !== filterValue) return false;
+      return match(r);
+    });
+
+    var counts = levels.map(function() { return 0; });
+    rows.forEach(function(r) {
+      var val = r[countField];
+      var idx = levels.findIndex(function(lv) { return lv[0] === val; });
+      if (idx >= 0) counts[idx]++;
+    });
+
+    var w = el.clientWidth || 280, h = 140;
+    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('width', w); svg.setAttribute('height', h);
+    svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+    el.appendChild(svg);
+
+    var maxCount = Math.max.apply(null, counts.concat([1]));
+    var n = levels.length;
+    var gap = 5;
+    var barW = (w - gap * (n - 1)) / n;
+
+    counts.forEach(function(count, i) {
+      var maxBarH = h - 40;
+      var barH = maxCount ? (count / maxCount) * maxBarH : 0;
+      var x = i * (barW + gap), y = h - 28 - barH;
+      var rect = document.createElementNS(svg.namespaceURI, 'rect');
+      rect.setAttribute('x', x); rect.setAttribute('y', y);
+      rect.setAttribute('width', barW); rect.setAttribute('height', Math.max(barH, count > 0 ? 2 : 0));
+      rect.setAttribute('rx', 3);
+      rect.setAttribute('fill', i === n - 1 ? (dash.colors ? dash.colors[0] : '#4C6EF5') : 'rgba(76,110,245,0.40)');
+      rect.style.cursor = 'pointer';
+      rect.addEventListener('mousemove', function(evt) {
+        var rect2 = el.getBoundingClientRect();
+        showTip(rect, el, levels[i][0] + ': ' + count, evt.clientX - rect2.left + 8, evt.clientY - rect2.top - 24);
+      });
+      rect.addEventListener('mouseleave', function() { hideTip(el); });
+      svg.appendChild(rect);
+
+      if (count > 0) {
+        var label = document.createElementNS(svg.namespaceURI, 'text');
+        label.setAttribute('x', x + barW / 2); label.setAttribute('y', y - 4);
+        label.setAttribute('text-anchor', 'middle'); label.setAttribute('font-size', '11');
+        label.setAttribute('fill', 'var(--color-fg-muted)');
+        label.textContent = count;
+        svg.appendChild(label);
+      }
+
+      var tick = document.createElementNS(svg.namespaceURI, 'text');
+      tick.setAttribute('x', x + barW / 2); tick.setAttribute('y', h - 6);
+      tick.setAttribute('text-anchor', 'middle'); tick.setAttribute('font-size', '9');
+      tick.setAttribute('fill', 'var(--color-fg-muted)');
+      var words = levels[i][1].split(' ');
+      if (words.length > 1 && barW < 48) {
+        var t1 = document.createElementNS(svg.namespaceURI, 'tspan');
+        t1.setAttribute('x', x + barW / 2); t1.setAttribute('dy', '-9');
+        t1.textContent = words[0];
+        var t2 = document.createElementNS(svg.namespaceURI, 'tspan');
+        t2.setAttribute('x', x + barW / 2); t2.setAttribute('dy', '10');
+        t2.textContent = words.slice(1).join(' ');
+        tick.appendChild(t1); tick.appendChild(t2);
+      } else {
+        tick.textContent = levels[i][1];
+      }
+      svg.appendChild(tick);
+    });
+
+    if (!rows.length) {
+      var note = document.createElementNS(svg.namespaceURI, 'text');
+      note.setAttribute('x', w / 2); note.setAttribute('y', h / 2); note.setAttribute('text-anchor', 'middle');
+      note.setAttribute('font-size', '11'); note.setAttribute('fill', 'var(--color-fg-muted)');
+      note.textContent = 'No responses for this filter'; svg.appendChild(note);
+    }
+  }
+
+  function drawGrowthChart(el) {
+    var g = dash.data('lw_walk_long');
+    if (g.status !== 'ok') { el.classList.add('dash-skeleton'); return; }
+    el.classList.remove('dash-skeleton');
+    while (el.firstChild) el.removeChild(el.firstChild);
+
+    if (!CYCLES_IN_ORDER.length) {
+      var p = document.createElement('p'); p.className = 'empty-note'; p.textContent = 'No learning walk rounds yet.';
+      el.appendChild(p); return;
+    }
+
+    function pointFor(item, cycle) {
+      var rows = g.data.filter(function(r) {
+        return r.item === item && r.cycle === cycle && r.level !== 'Not Observed at This Time'
+          && SCORE_MAP.hasOwnProperty(r.level) && match(r);
+      });
+      if (!rows.length) return null;
+      var sum = rows.reduce(function(acc, r) { return acc + SCORE_MAP[r.level]; }, 0);
+      return { avg: sum / rows.length, n: rows.length };
+    }
+
+    var w = el.clientWidth || 600, h = 300;
+    var marginLeft = 40, marginRight = 16, marginTop = 16, marginBottom = 36;
+    var plotW = w - marginLeft - marginRight;
+    var plotH = h - marginTop - marginBottom;
+
+    var svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('width', w); svg.setAttribute('height', h);
+    svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+    el.appendChild(svg);
+
+    var nCycles = CYCLES_IN_ORDER.length;
+    function xScale(ci) {
+      if (nCycles === 1) return marginLeft + plotW / 2;
+      return marginLeft + (ci / (nCycles - 1)) * plotW;
+    }
+    function yScale(score) { return marginTop + (1 - score / 3) * plotH; }
+
+    // gridlines + y-axis ticks (0-3)
+    [0, 1, 2, 3].forEach(function(score) {
+      var y = yScale(score);
+      var gridline = document.createElementNS(svg.namespaceURI, 'line');
+      gridline.setAttribute('x1', marginLeft); gridline.setAttribute('x2', w - marginRight);
+      gridline.setAttribute('y1', y); gridline.setAttribute('y2', y);
+      gridline.setAttribute('stroke', 'var(--color-border-line)'); gridline.setAttribute('stroke-width', '1');
+      svg.appendChild(gridline);
+
+      var tick = document.createElementNS(svg.namespaceURI, 'text');
+      tick.setAttribute('x', marginLeft - 8); tick.setAttribute('y', y + 4);
+      tick.setAttribute('text-anchor', 'end'); tick.setAttribute('font-size', '10.5');
+      tick.setAttribute('fill', 'var(--color-fg-muted)');
+      tick.textContent = score;
+      svg.appendChild(tick);
+    });
+
+    // x-axis cycle labels
+    CYCLES_IN_ORDER.forEach(function(cycle, ci) {
+      var tick = document.createElementNS(svg.namespaceURI, 'text');
+      tick.setAttribute('x', xScale(ci)); tick.setAttribute('y', h - marginBottom + 18);
+      tick.setAttribute('text-anchor', 'middle'); tick.setAttribute('font-size', '11');
+      tick.setAttribute('fill', 'var(--color-fg-muted)');
+      tick.textContent = cycle;
+      svg.appendChild(tick);
+    });
+
+    var anyData = false;
+
+    LW_ITEMS.forEach(function(item, itemIdx) {
+      if (HIDDEN_HLPS[item]) return;
+      var color = GROWTH_COLORS[itemIdx % GROWTH_COLORS.length];
+      var points = CYCLES_IN_ORDER.map(function(cycle, ci) {
+        var pt = pointFor(item, cycle);
+        return pt ? { x: xScale(ci), y: yScale(pt.avg), avg: pt.avg, n: pt.n, cycle: cycle } : null;
+      });
+
+      // connect consecutive non-null points with line segments
+      var segment = [];
+      points.concat([null]).forEach(function(pt) {
+        if (pt) { segment.push(pt); }
+        else {
+          if (segment.length > 1) {
+            var d = segment.map(function(p, i) { return (i === 0 ? 'M' : 'L') + p.x + ',' + p.y; }).join(' ');
+            var path = document.createElementNS(svg.namespaceURI, 'path');
+            path.setAttribute('d', d); path.setAttribute('fill', 'none');
+            path.setAttribute('stroke', color); path.setAttribute('stroke-width', '2');
+            svg.appendChild(path);
+          }
+          segment = [];
+        }
+      });
+
+      points.forEach(function(pt) {
+        if (!pt) return;
+        anyData = true;
+        var circle = document.createElementNS(svg.namespaceURI, 'circle');
+        circle.setAttribute('cx', pt.x); circle.setAttribute('cy', pt.y); circle.setAttribute('r', 4);
+        circle.setAttribute('fill', color);
+        circle.style.cursor = 'pointer';
+        circle.addEventListener('mousemove', function(evt) {
+          var rect2 = el.getBoundingClientRect();
+          showTip(circle, el, 'HLP ' + (itemIdx + 1) + ' · ' + pt.cycle + ': ' + pt.avg.toFixed(2) + ' (n=' + pt.n + ')',
+            evt.clientX - rect2.left + 8, evt.clientY - rect2.top - 24);
+        });
+        circle.addEventListener('mouseleave', function() { hideTip(el); });
+        svg.appendChild(circle);
+      });
+    });
+
+    if (!anyData) {
+      var note = document.createElementNS(svg.namespaceURI, 'text');
+      note.setAttribute('x', w / 2); note.setAttribute('y', h / 2); note.setAttribute('text-anchor', 'middle');
+      note.setAttribute('font-size', '11'); note.setAttribute('fill', 'var(--color-fg-muted)');
+      note.textContent = 'No responses for this filter'; svg.appendChild(note);
+    }
+  }
+
+  var NOTE_COLLAPSE_THRESHOLD = 220;
+
+  function buildNoteCard(r) {
+    var text = r.text || '';
+    var metaText = r.grade + ' · ' + r.site + ' · ' + r.content_area;
+
+    if (text.length <= NOTE_COLLAPSE_THRESHOLD) {
+      var card = document.createElement('div'); card.className = 'text-card';
+      var meta = document.createElement('div'); meta.className = 'text-meta'; meta.textContent = metaText;
+      var body = document.createElement('p'); body.className = 'text-body'; body.textContent = text;
+      card.appendChild(meta); card.appendChild(body);
+      return card;
+    }
+
+    var preview = text.slice(0, NOTE_COLLAPSE_THRESHOLD).replace(/\s+\S*$/, '') + '…';
+
+    var details = document.createElement('details'); details.className = 'text-card';
+    var summary = document.createElement('summary');
+
+    var top = document.createElement('div'); top.className = 'text-summary-top';
+    var meta = document.createElement('span'); meta.className = 'text-meta'; meta.textContent = metaText;
+    var chevron = document.createElement('span'); chevron.className = 'text-chevron'; chevron.textContent = '▸';
+    top.appendChild(meta); top.appendChild(chevron);
+
+    var previewEl = document.createElement('p'); previewEl.className = 'text-preview'; previewEl.textContent = preview;
+
+    summary.appendChild(top);
+    summary.appendChild(previewEl);
+
+    var body = document.createElement('p'); body.className = 'text-body'; body.textContent = text;
+
+    details.appendChild(summary);
+    details.appendChild(body);
+    return details;
+  }
+
+  function drawLwFreetext(el) {
+    var g = dash.data('lw_freetext');
+    if (g.status !== 'ok') { el.classList.add('dash-skeleton'); return; }
+    el.classList.remove('dash-skeleton');
+    while (el.firstChild) el.removeChild(el.firstChild);
+    var rows = g.data.filter(match);
+    if (!rows.length) {
+      var p = document.createElement('p'); p.className = 'empty-note'; p.textContent = 'No notes for this filter.';
+      el.appendChild(p); return;
+    }
+
+    var byQuestion = {};
+    rows.forEach(function(r) {
+      (byQuestion[r.question] = byQuestion[r.question] || []).push(r);
+    });
+
+    Object.keys(byQuestion).forEach(function(question) {
+      var groupRows = byQuestion[question];
+      var group = document.createElement('div'); group.className = 'freetext-q-group';
+
+      var title = document.createElement('h4'); title.className = 'freetext-q-title';
+      title.textContent = question + ' ';
+      var count = document.createElement('span'); count.className = 'freetext-q-count';
+      count.textContent = '(' + groupRows.length + (groupRows.length === 1 ? ' response' : ' responses') + ')';
+      title.appendChild(count);
+      group.appendChild(title);
+
+      var grid = document.createElement('div'); grid.className = 'text-grid';
+      groupRows.forEach(function(r) {
+        grid.appendChild(buildNoteCard(r));
+      });
+      group.appendChild(grid);
+      el.appendChild(group);
+    });
+  }
+
+  function drawHeadlineLwN(el) {
+    var g = dash.data('lw_response_meta');
+    if (g.status !== 'ok') return;
+    el.textContent = g.data.filter(match).length;
+  }
+  function drawHeadlineLwDeveloping(el) {
+    var g = dash.data('lw_walk_long');
+    if (g.status !== 'ok') return;
+    var rows = g.data.filter(function(r) {
+      return r.level !== 'Not Observed at This Time' && match(r);
+    });
+    if (!rows.length) { el.textContent = '0%'; return; }
+    var hit = rows.filter(function(r) {
+      return r.level === 'Developing Implementation' || r.level === 'Full Implementation';
+    }).length;
+    el.textContent = Math.round(100 * hit / rows.length) + '%';
+  }
+
+  function uniqueSorted(rows, field, order) {
+    var vals = Array.from(new Set(rows.map(function(r) { return r[field]; }).filter(Boolean)));
+    if (order) {
+      vals.sort(function(a, b) {
+        var ia = order.indexOf(a), ib = order.indexOf(b);
+        if (ia === -1) ia = 999; if (ib === -1) ib = 999;
+        return ia - ib;
+      });
+    } else {
+      vals.sort();
+    }
+    return vals;
+  }
+
+  function buildSeg(container, paramName, allLabel, values) {
+    while (container.firstChild) container.removeChild(container.firstChild);
+    var current = (dash.params() || {})[paramName] || 'all';
+    function makeBtn(label, value) {
+      var btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 'seg-btn' + (current === value ? ' active' : '');
+      btn.textContent = label;
+      btn.addEventListener('click', function() {
+        var p = {}; p[paramName] = value;
+        dash.setParams(p);
+        redrawInteractive();
+      });
+      container.appendChild(btn);
+    }
+    makeBtn(allLabel, 'all');
+    values.forEach(function(v) { makeBtn(v, v); });
+  }
+
+  function redrawInteractive() {
+    root.querySelectorAll('[data-draw="rankchart"]').forEach(drawRankChart);
+    root.querySelectorAll('[data-draw="growthchart"]').forEach(drawGrowthChart);
+    root.querySelectorAll('[data-draw="lw-freetext"]').forEach(drawLwFreetext);
+    root.querySelectorAll('[data-draw="hl-lw-n"]').forEach(drawHeadlineLwN);
+    root.querySelectorAll('[data-draw="hl-lw-developing"]').forEach(drawHeadlineLwDeveloping);
+
+    var lwMeta = dash.data('lw_response_meta');
+    if (lwMeta.status === 'ok') {
+      var gradeSeg = document.getElementById('grade-seg');
+      var siteSeg = document.getElementById('site-seg');
+      var caSeg = document.getElementById('content-area-seg');
+      if (gradeSeg) buildSeg(gradeSeg, 'grade', 'All Grades', uniqueSorted(lwMeta.data, 'grade', GRADE_ORDER));
+      if (siteSeg) buildSeg(siteSeg, 'site', 'All Sites', uniqueSorted(lwMeta.data, 'site', null));
+      if (caSeg) buildSeg(caSeg, 'content_area', 'All Subjects', uniqueSorted(lwMeta.data, 'content_area', null));
+    }
+  }
+
+  dash.draw('rankchart', drawRankChart);
+  dash.draw('growthchart', drawGrowthChart);
+  dash.draw('lw-freetext', drawLwFreetext);
+  dash.draw('hl-lw-n', drawHeadlineLwN);
+  dash.draw('hl-lw-developing', drawHeadlineLwDeveloping);
+
+  dash.onData(function() { setAccentVars(); redrawInteractive(); });
+
+  var resetBtn = document.getElementById('reset-filters');
+  if (resetBtn) resetBtn.addEventListener('click', function() { dash.resetParams(); redrawInteractive(); });
+
+  var expandAllBtn = document.getElementById('expand-all-notes');
+  if (expandAllBtn) expandAllBtn.addEventListener('click', function() {
+    root.querySelectorAll('#lw-freetext-container details.text-card').forEach(function(d) { d.open = true; });
+  });
+  var collapseAllBtn = document.getElementById('collapse-all-notes');
+  if (collapseAllBtn) collapseAllBtn.addEventListener('click', function() {
+    root.querySelectorAll('#lw-freetext-container details.text-card').forEach(function(d) { d.open = false; });
+  });
+
+  var growthLegend = document.getElementById('growth-legend');
+  function redrawGrowthChartOnly() {
+    root.querySelectorAll('[data-draw="growthchart"]').forEach(drawGrowthChart);
+  }
+  function setLegendItemState(btn, visible) {
+    btn.setAttribute('aria-pressed', visible ? 'true' : 'false');
+    HIDDEN_HLPS[btn.getAttribute('data-item')] = !visible;
+  }
+  if (growthLegend) growthLegend.addEventListener('click', function(evt) {
+    var btn = evt.target.closest('.growth-legend-item');
+    if (!btn || !growthLegend.contains(btn)) return;
+    var isVisible = btn.getAttribute('aria-pressed') !== 'false';
+    setLegendItemState(btn, !isVisible);
+    redrawGrowthChartOnly();
+  });
+  var growthShowAllBtn = document.getElementById('growth-show-all');
+  if (growthShowAllBtn) growthShowAllBtn.addEventListener('click', function() {
+    if (growthLegend) growthLegend.querySelectorAll('.growth-legend-item').forEach(function(btn) { setLegendItemState(btn, true); });
+    redrawGrowthChartOnly();
+  });
+  var growthHideAllBtn = document.getElementById('growth-hide-all');
+  if (growthHideAllBtn) growthHideAllBtn.addEventListener('click', function() {
+    if (growthLegend) growthLegend.querySelectorAll('.growth-legend-item').forEach(function(btn) { setLegendItemState(btn, false); });
+    redrawGrowthChartOnly();
+  });
+
+  window.addEventListener('resize', redrawInteractive);
+})();
+</script>
+
+<div style="text-align:center; margin-top:18px; opacity:0.6;">
+  <img src="https://hits.sh/kernkids.github.io/bfi-f-learning-walk-dashboard.svg?style=flat-square&label=views&color=4c6ef5" alt="view count" style="height:18px; vertical-align:middle;">
+</div>
+</div>
+</body>
+</html>
